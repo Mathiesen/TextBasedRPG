@@ -1,5 +1,4 @@
-﻿using The_legend_of_Kunz.Areas;
-using The_legend_of_Kunz.Areas.Implementation;
+﻿using Areas.Implementation;
 
 namespace Areas;
 

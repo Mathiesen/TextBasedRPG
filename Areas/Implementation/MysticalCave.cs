@@ -1,6 +1,4 @@
-﻿using Areas;
-
-namespace The_legend_of_Kunz.Areas.Implementation;
+﻿namespace Areas.Implementation;
 
 public class MysticalCave : Area
 {
