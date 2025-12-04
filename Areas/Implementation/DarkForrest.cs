@@ -11,9 +11,13 @@ public class DarkForrest : Area
         {5, "Skeletons"},
         {6, "Unicorn"}
     };
+
+    private Random _random;
+    
     public DarkForrest()
     {
         Description();
+        _random = new Random();
     }
 
     public override void Description()
@@ -24,6 +28,6 @@ public class DarkForrest : Area
 
     public override void RandomEncounter()
     {
-        
+        var roll = _random.Next(1, 11);
     }
 }
