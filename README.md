@@ -1,6 +1,6 @@
 # The Legend of Kunz - Text-Based RPG
 
-A console-based role-playing game built with C# and .NET 9.0, featuring character classes, inventory management, combat systems, and explorable areas.
+A console-based role-playing game built with C# and .NET 9.0, featuring character classes, inventory management, combat systems, and explorable areas. Amazing!
 
 ## 📋 Table of Contents
 
